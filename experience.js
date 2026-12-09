@@ -26,11 +26,9 @@
       observer = new IntersectionObserver(entries => {
         entries.forEach(entry => {
           if (entry.target === frame) frame.classList.toggle('in-view', entry.isIntersecting);
-          if (entry.isIntersecting) {
-            entry.target.classList.add('is-revealed');
-          } else {
-            entry.target.classList.remove('is-revealed');
-          }
+          // Reveal once: removing the class slid the element away, changed its intersection
+          // state and made it flicker when scrolling stopped near the observer edge.
+          if (entry.isIntersecting) entry.target.classList.add('is-revealed');
         });
       }, { threshold: 0, rootMargin: '-12% 0px -16% 0px' });
       root.classList.add('motion-supported');
