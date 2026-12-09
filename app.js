@@ -8,7 +8,8 @@ const english={
   "heroLine1": "Appliances & electronics.",
   "heroLine2": "Wholesale supply.",
   "heroDescription": "Wholesale supply of home appliances and consumer electronics. We work with suppliers and business customers in Poland and abroad.",
-  "heroCta": "Discuss cooperation",
+  "heroCta": "Request an offer",
+  "heroCta2": "How we work",
   "heroFoot": "Rodmis sp. z o.o.",
   "discover": "About Rodmis",
   "brandsLabel": "SELECTED BRANDS IN OUR PRODUCT RANGE",
@@ -52,7 +53,26 @@ const english={
   "backTop": "Back to top",
   "categoryCta": "Ask about availability",
   "frameNote": "Availability of individual models is confirmed on request.",
-  "swipeHint": "Swipe to explore the categories →"
+  "swipeHint": "Swipe to explore the categories →",
+  "why1T": "From enquiry to delivery",
+  "why1": "We handle a business order at every stage — the offer, documents and shipping.",
+  "why2T": "Availability on request",
+  "why2": "We confirm the availability of the models you name before agreeing terms.",
+  "why3T": "Individual terms",
+  "why3": "Price, payment and delivery date are agreed with each partner separately.",
+  "why4T": "Poland and abroad",
+  "why4": "We work with suppliers and buyers in Poland and abroad.",
+  "formLabel": "REQUEST FOR QUOTATION",
+  "formTitle": "Tell us what you need.",
+  "formIntro": "Send models and quantities and we will come back with an offer. Suppliers: introduce your product range.",
+  "fCompany": "Company",
+  "fName": "Full name",
+  "fEmail": "E-mail",
+  "fPhone": "Phone (optional)",
+  "fMsg": "Models and quantities / supply offer",
+  "fSubmit": "Prepare message",
+  "fNote": "Your email app will open with a ready message. We use your data only to reply — <a href=\"privacy.html\">privacy policy</a>.",
+  "privacyLink": "Privacy & cookies"
 };
 const elements=[...document.querySelectorAll('[data-i18n]')];
 const polish=Object.fromEntries(elements.map(el=>[el.dataset.i18n,el.innerHTML]));

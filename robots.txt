@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://rodmis.com/sitemap.xml
